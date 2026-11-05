@@ -1,0 +1,9 @@
+Explicación de la Tabla estimacion de priorizacion:
+
+    User Stories: Las historias enfocadas en el turista y el residente local tienen alto impacto y urgencia media a alta debido a su potencial para mejorar significativamente la experiencia del usuario y fidelizar clientes.
+    Optimización de Rutas y Recomendaciones con IA: Este ítem tiene un alto impacto y es urgente, pero también es complejo y podría presentar más riesgos debido a la necesidad de tecnología avanzada y integración con sistemas existentes.
+    Problemas y Mejoras: Los problemas como la disponibilidad en horas pico y el mantenimiento de bicicletas tienen un alto impacto, pues afectan directamente la satisfacción y retención del usuario.
+
+Esta tabla es una representación simplificada y debería ser ajustada con datos más específicos y análisis detallado para una priorización precisa en un contexto real. 
+
+

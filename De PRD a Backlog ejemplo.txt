@@ -1,0 +1,96 @@
+De PRD a Backlog: ejemplo para un Servicio de Reserva y Alquiler de Bicicletas
+
+Imaginemos que estamos desarrollando un servicio digital para reservar y alquilar bicicletas en una ciudad, potenciado por IA. 
+
+Contamos con un PRD muy simple, y vamos a ver cómo enriquecer este contenido iterativamente para generar un backlog de producto sólido.
+
+    Producto: Servicio de Reserva y Alquiler de Bicicletas
+
+PRD Básico
+
+    Objetivo del Producto: Proveer una plataforma fácil de usar para que los usuarios puedan reservar y alquilar bicicletas en diferentes estaciones de la ciudad.
+    Funcionalidades Principales:
+        Reserva de bicicletas en estaciones seleccionadas.
+        Sistema de pago integrado para procesar transacciones.
+        Visualización de disponibilidad en tiempo real.
+        Sistema de recomendaciones basado en IA para sugerir rutas y bicicletas según el perfil del usuario.
+
+
+Ejemplo: Uso de IA para generar y enriquecer User Stories
+
+
+En este ejemplo se muestran diferentes prompts que ayudan a generar el backlog o enriquecer el contenido existente con IA. 
+
+Prompt para generar User Stories sin contexto:
+
+    Genera cinco user stories para un sistema de reservas de bicicletas considerando diferentes tipos de usuarios y sus necesidades
+
+Respuesta 🤖
+
+    User Story 1: Turista Explorador
+        Como un turista que visita la ciudad por primera vez, quiero reservar una bicicleta fácilmente desde mi smartphone para explorar los lugares turísticos recomendados.
+    User Story 2: Residente Local
+        Como un residente que usa la bicicleta diariamente, quiero poder programar reservas recurrentes para asegurar mi transporte a la hora de ir al trabajo.
+    User Story 3: Usuario Ocasional
+        Como alguien que usa bicicletas esporádicamente, deseo recibir notificaciones sobre la disponibilidad de bicicletas en mi área para decidir cuándo alquilar una.
+    User Story 4: Usuario con Discapacidad
+        Como una persona con discapacidad, necesito que la plataforma me muestre opciones de bicicletas adaptadas y estaciones de fácil acceso.
+    User Story 5: Planificador Familiar
+        Como padre que planea actividades familiares, quiero reservar múltiples bicicletas de diferentes tamaños y tipos en una sola transacción.
+
+Prompt para pasar de funcionalidades a User Stories, con el contexto del PRD:
+
+    Dado el objetivo de producto [...] y las funcionalidades principales [...], define los títulos de las historias de usuario principales siguiendo el formato estándar
+
+Respuesta 🤖
+
+1. Como usuario, quiero poder ver las estaciones de bicicletas más cercanas en un mapa para seleccionar la más conveniente.
+
+2. Como usuario, quiero reservar una bicicleta para asegurarme de que esté disponible cuando llegue a la estación.
+
+3. Como usuario, quiero pagar mi alquiler de bicicleta a través de la aplicación para facilitar el proceso de alquiler.
+
+4. Como usuario, quiero recibir recomendaciones personalizadas de bicicletas y rutas basadas en mi historial y preferencias.
+
+
+Prompt para conseguir ejemplos y más detalle de una feature:
+
+    Proporcionar ejemplos de cómo aplicar algoritmos de machine learning para optimizar las recomendaciones de rutas y bicicletas basadas en preferencias y comportamientos del usuario
+
+Respuesta 🤖
+
+Aplicación de Algoritmos de Machine Learning:
+
+    Modelos de recomendación personalizada: Utilizar técnicas como filtrado colaborativo para sugerir rutas y bicicletas basadas en las preferencias y comportamientos pasados de los usuarios.
+    Optimización de rutas: Aplicar algoritmos de optimización de rutas, como el Algoritmo de Dijkstra, para encontrar el camino más eficiente basado en la ubicación actual del usuario y condiciones del tráfico en tiempo real.
+    Análisis predictivo: Implementar modelos predictivos para estimar la demanda de bicicletas en diferentes áreas y momentos, permitiendo una distribución más eficiente de los recursos.
+
+Otro prompt para conseguir detalles técnicos, en este caso con contexto:
+
+    Dadas las historias de usuario anteriores, qué requisitos técnicos se necesitarían?
+
+Respuesta 🤖
+
+1. Integrar un mapa interactivo con datos de ubicación en tiempo real.
+
+2. Desarrollar una API para el manejo de reservas y transacciones de alquiler.
+
+3. Implementar un módulo de pago seguro en la aplicación.
+
+4. Crear un sistema de recomendación usando machine learning para personalizar sugerencias de rutas y bicicletas.
+ 
+
+Prompt para detectar posibles problemas y sugerir mejoras:
+
+    Analiza las funcionalidades existentes del sistema de alquiler de bicicletas para identificar los cinco problemas más comunes que los usuarios podrían enfrentar y sugerir mejoras
+
+Respuesta 🤖
+
+Análisis de Problemas Comunes:
+
+    Disponibilidad limitada en horas pico: Sugerir un sistema dinámico de precios o reservas anticipadas para mejorar la disponibilidad.
+    Mantenimiento de bicicletas: Implementar un sistema automatizado para reportar y rastrear problemas de mantenimiento, basado en el feedback del usuario y sensores IoT.
+    Dificultad en la localización de estaciones: Mejorar la interfaz de usuario con mapas más claros y opciones de realidad aumentada para encontrar estaciones cercanas fácilmente.
+    Integración con otros medios de transporte: Proporcionar una opción en la app para integrar la planificación de rutas que incluya otros modos de transporte público.
+    Soporte al cliente deficiente: Establecer un sistema de atención al cliente más reactivo y accesible mediante chatbots de IA y líneas directas de soporte.
+

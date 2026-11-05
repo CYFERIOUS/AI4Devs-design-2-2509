@@ -1,0 +1,42 @@
+SubSeq
+
+SubSeq es una herramienta impulsada por IA que ayuda a los equipos de desarrollo en la planificación y asignación inteligente de tareas, optimizando el flujo de trabajo a través de:
+
+    Generación automática de tickets según necesidades del proyecto.
+    Asignación basada en capacidades y experiencia de cada desarrollador.
+    Smart estimation, proporcionando tiempos de entrega más precisos.
+Zentik AI
+
+Zentrik es una plataforma de gestión de productos potenciada por inteligencia artificial que transforma ideas en sprints accionables en cuestión de segundos. La plataforma automatiza la redacción de historias de usuario, la creación de tareas y la planificación de sprints, permitiendo a los equipos de producto centrarse en decisiones estratégicas mientras se reduce la carga operativa.
+Funcionalidades principales:
+
+    Automatización de historias de usuario y tareas: Genera automáticamente historias de usuario y tareas detalladas, reduciendo el tiempo de planificación manual.
+    Planificación de sprints inteligente: Organiza y prioriza las tareas en sprints optimizados, alineados con los objetivos del equipo.
+    Generación asistida de documentación técnica: Facilita la creación de documentación clara y estructurada, mejorando la alineación entre equipos de producto y desarrollo.
+    Estrategias de lanzamiento automatizadas: Propone planes de lanzamiento basados en mejores prácticas, asegurando entregas eficientes y coordinadas.
+    Integración con herramientas de desarrollo y gestión: Conecta con plataformas como Jira, Notion y Slack para mantener sincronización y trazabilidad en todo el ciclo de vida del producto.
+    Optimización de flujos de trabajo: Reduce la carga operativa mediante automatizaciones inteligentes, permitiendo a los equipos enfocarse en la innovación y toma de decisiones estratégicas.
+
+Alloy
+
+Alloy es una herramienta de prototipado con inteligencia artificial orientada a equipos de producto que quieren transformar ideas y flujos de usuario en prototipos realistas de forma ágil. Con Alloy puedes “capturar” tu producto existente (páginas, componentes) y a partir de ahí generar prototipos interactivos que se ven y se comportan casi como el producto real.
+Casos de uso típicos
+
+    Cuando quieres validar una nueva funcionalidad sin construirla primero.
+    Al presentar propuestas visuales al equipo de diseño, stakeholders o usuarios.
+    Para iterar rápidamente sobre ideas de UI/UX con un feedback más cercano al producto real.
+    Como puente entre producto/diseño y desarrollo para alinear expectativas visuales.
+
+Beneficios clave de usar Alloy
+
+    Prototipo “exacto”: los prototipos resultantes se ajustan al estilo, componentes y diseño del producto real — no son simples wireframes.
+    Captura rápida: puedes “tomar” páginas existentes mediante una extensión del navegador o mediante URL, evitando reconstruir interfaces de cero.
+    Edición híbrida: mezcla edición visual tradicional con prompts (describir cambios por texto) para acelerar ajustes.
+    Colaboración instantánea: compartir prototipos con el equipo y recopilar feedback es inmediato.
+    Integraciones: Alloy se conecta con más de 20 herramientas (insights, productos, sistemas de diseño) para que las ideas fluyan entre herramientas existentes.
+
+Qué NO esperar (limitaciones actuales)
+
+    No exporta código legible ni estructura de archivos para producción (no está pensado como generador de código listo para deploy).
+    Aún no soporta importar diseños desde Figma directamente — la mejor manera de obtener resultados es capturar la app existente.
+

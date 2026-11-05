@@ -1,0 +1,55 @@
+2. Priorización del Backlog de Producto
+
+Para priorizar eficazmente el backlog de un proyecto de desarrollo de software, especialmente en un contexto Agile, se deben considerar múltiples factores que afectan tanto la entrega del proyecto como la satisfacción del usuario final. Aquí se detallan los elementos y consideraciones esenciales para una priorización efectiva:
+Factores para la Priorización del Backlog
+
+    Valor del Negocio: Identificar las user stories y mejoras que aportan el mayor valor al negocio o a los usuarios finales. Esto incluye impacto en la retención de usuarios, atractivo para nuevos usuarios y potencial de ingresos.
+    Urgencia: Determinar qué características son más urgentes en términos de necesidades del mercado o compromisos con los stakeholders.
+    Dependencias: Reconocer y priorizar tareas que otras tareas dependen para su implementación. Esto asegura un flujo de trabajo lógico y eficiente.
+    Coste de implementación: Considerar el esfuerzo, los recursos y el tiempo necesarios para cada tarea. Priorizar aquellas con la mejor relación costo-beneficio.
+    Riesgos y obstáculos potenciales: Evaluar los riesgos asociados con cada user story o mejora y su impacto potencial en el proyecto.
+    Feedback del usuario: Integrar las opiniones y preferencias de los usuarios, especialmente en áreas críticas de la interfaz de usuario y la experiencia del usuario.
+    Madurez tecnológica: Considerar la madurez y la viabilidad de las soluciones tecnológicas propuestas para cada tarea.
+
+Proceso de priorización
+
+    Revisión de Stakeholders: Involucrar a los stakeholders clave en el proceso de priorización para asegurar que el backlog refleje los objetivos del negocio.
+    Sesiones de Priorización con el Equipo: Utilizar técnicas como Planning Poker o la matriz de Eisenhower para consensuar la importancia de cada tarea.
+    Iteración y Reevaluación: El backlog debe ser dinámico, reevaluando y ajustando las prioridades regularmente a medida que avanza el proyecto y surgen nuevos datos.
+
+Dado que la priorización es una tarea tan crítica en el devenir de un proyecto de software, y cada vez se tiene más en cuenta la opinión de los programadores, te recomiendo ver los recursos adicionales sobre este tema al final del módulo.
+
+Ejemplo: Uso de IA para priorizar el Backlog
+
+Siguiendo con el servicio de reserva de bicicletas, a continuación te mostramos un ejemplo de cómo usar las historias de usuario creadas para convertirlo en un backlog priorizado:
+
+Prompt:
+
+    Considera el backlog de producto creado anteriormente para el sistema de reserva de bicicletas:
+
+    User Stories
+
+        User Story 1: Turista Explorador. Como un turista que visita la ciudad por primera vez, quiero reservar una bicicleta fácilmente desde mi smartphone para explorar los lugares turísticos recomendados.
+        User Story 2: Residente Local. Como un residente que usa la bicicleta diariamente, quiero poder programar reservas recurrentes para asegurar mi transporte a la hora de ir al trabajo.
+
+    [...]
+
+    Estima por cada item en el backlog (genera una tabla markdown):
+
+        Impacto en el usuario y valor del negocio.
+        Urgencia basada en tendencias del mercado y feedback de usuarios.
+        Complejidad y esfuerzo estimado de implementación.
+        Riesgos y dependencias entre tareas.
+
+Respuesta 🤖
+
+Para evaluar y priorizar el backlog utilizando un algoritmo de aprendizaje automático, primero es esencial definir los criterios de evaluación y luego asignar una puntuación a cada ítem del backlog. Las siguientes categorías pueden ser consideradas para cada ítem:
+
+Criterios de Priorización:
+
+    Impacto en el usuario y valor del negocio
+    Urgencia basada en tendencias del mercado y feedback de usuarios
+    Complejidad y esfuerzo estimado de implementación
+    Riesgos y dependencias entre tareas
+
+Estimación de Priorización:

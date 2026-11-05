@@ -1,0 +1,8 @@
+Cómo la IA ayuda a crear un Backlog
+
+    Priorización Automatizada: Los asistentes IA pueden analizar y priorizar elementos del backlog basándose en algoritmos que consideran urgencia, impacto y recursos disponibles, si se ha hecho este análisis en el equipo
+    Generación de User Stories: generar user stories a partir de grandes volúmenes de datos de feedback de usuarios, identificando patrones y necesidades comunes. También para enriquecer aquellas ya creadas, con un mejor formateo (= legibilidad) o incorporando más User Acceptance Criteria que no se habían considerado, por ejemplo.
+    Detección de Bugs: si la IA o los ingenieros detectan posibles errores, se puede automatizar el proceso para que se añadan automáticamente al backlog con la información relevante de diferentes fuentes para ser solucionados.
+    Simulaciones de Impacto: Hay herramientas de IA que permiten simulan el impacto de cambios propuestos, ayudando a decidir qué incorporar al backlog.
+    Integración de Feedback: En esa línea, también hay sistemas de IA que integran y analizan continuamente el feedback de usuarios para ajustar y actualizar el backlog.
+

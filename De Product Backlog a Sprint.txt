@@ -1,0 +1,15 @@
+De Product Backlog a Sprint Backlog
+
+
+Ya se ha mencionado que los equipos ágiles trabajan en intervalos de tiempo cortos, normalmente denominados Sprints o iteraciones, donde el objetivo es maximizar el valor entregado. 
+
+Para maximizar ese valor, es fundamental priorizar las historias de usuario que más valor aportan, como ya se ha comentado. Y son solo aquellas al principio de la lista las que se discuten en la sesión de planificación, a fin de usar el tiempo de manera eficiente
+
+    Recuerda que en un contexto de incertidumbre y volatilidad (VUCA), los cambios que afectan al producto son frecuentes, tanto por factores internos, como nuevo feedback recogido, o ajenos, como una pandemia o la subida de los tipos de interés. Adaptar las prioridades de las historias de usuario y construir de manera iterativa son la forma de adaptarse eficazmente a los cambios
+
+En la sesión de planificación, se pasa de historias de usuario a tickets de trabajo, y se estima el esfuerzo necesario para completar cada uno. Es lógico que si el tiempo destinado al Sprint es fijo (por ejemplo, 2 semanas), la capacidad es fija y conocida. Por tanto, sólo se podrán entregar tickets hasta que la suma de sus esfuerzos exceda la capacidad.
+
+En Agile, el artefacto que define el trabajo a realizar durante un determinado Sprint se denomina Sprint Backlog 
+Backlog de Sprint 
+
+Es la parte del backlog de producto que se selecciona para ser completado en el próximo sprint. Contiene los tickets de trabajo que el equipo se compromete a completar durante un sprint para alcanzar los objetivos del mismo.

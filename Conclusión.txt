@@ -1,0 +1,7 @@
+Conclusión
+
+El backlog en Agile es una herramienta vital que evoluciona con el proyecto, garantizando que el equipo se mantenga enfocado y alineado con las necesidades del usuario. 
+
+Se ha compartido un ejemplo para mostrar cómo la integración de IA en esta fase no solo aumenta la eficiencia sino que también mejora la calidad y relevancia de los elementos que se incluyen, permitiendo una gestión más dinámica y adaptativa del desarrollo del producto.
+
+Como siempre, la calidad del contexto introducido es clave para obtener respuestas de calidad. Y como siempre, aunque esto puede ser una muy buena semilla que agilice la creación de artefactos y documentación, debemos revisar de manera concienzuda la respuesta para retocar, ampliar o corregir aquello que, según nuestro criterio y nuestra experiencia como ingenieros/as, consideremos.

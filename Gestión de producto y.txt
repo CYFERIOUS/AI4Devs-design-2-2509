@@ -1,0 +1,19 @@
+Gestión de producto y User Stories 
+
+1. Visión general de la gestión de producto
+
+En el contexto de las metodologías ágiles, hay varios elementos a distintos niveles de abstracción que trabajan en conjunto para facilitar la planificación y ejecución efectiva de productos y proyectos. 
+Product Roadmap
+
+Es un plan estratégico de alto nivel que define la visión y dirección del producto a lo largo del tiempo. El roadmap comunica los objetivos y las prioridades a largo plazo, y está diseñado para guiar la toma de decisiones estratégicas en relación con el desarrollo del producto.
+Épica
+
+Una épica es una gran agrupación de trabajo que se puede desglosar en historias de usuario más pequeñas. Las épicas son componentes clave del roadmap y representan iniciativas o características importantes que se desarrollarán.
+Historia de Usuario
+
+Las historias de usuario son descripciones cortas y simples de una característica desde la perspectiva del usuario final. Estas historias ayudan a que el equipo entienda lo que necesita el usuario y por qué. Las historias de usuario son desgloses de las épicas y se diseñan para ser entregadas en uno o varios sprints.
+Ticket de Trabajo
+
+Los tickets o tareas son aún más específicos que las historias de usuario y a menudo representan acciones concretas que se deben realizar para completar una historia de usuario. Estos pueden incluir bugs a corregir, mejoras, o tareas específicas de desarrollo y pruebas.
+
+

@@ -1,0 +1,34 @@
+Ejemplo de un Ticket de trabajo bien formulado
+
+Un ticket de trabajo bien estructurado es crucial para la gestión eficiente de proyectos Agile. Debe proporcionar toda la información necesaria de manera clara y accesible para facilitar la ejecución de las tareas y la colaboración entre los miembros del equipo. Aquí te mostramos un ejemplo que puedes usar como referencia, e incluso usar como plantilla en tu asistente IA para estructurar la información de una manera estándar para tus proyectos:
+
+
+Título: Implementación de Autenticación de Dos Factores (2FA)
+
+Descripción: Añadir autenticación de dos factores para mejorar la seguridad del login de usuarios. Debe soportar aplicaciones de autenticación como Authenticator y mensajes SMS.
+
+Criterios de Aceptación:
+
+    Los usuarios pueden seleccionar 2FA desde su perfil.
+    Soporte para Google Authenticator y SMS.
+    Los usuarios deben confirmar el dispositivo 2FA durante la configuración.
+
+Prioridad: Alta
+
+Estimación: 8 puntos de historia
+
+Asignado a: Equipo de Backend
+
+Etiquetas: Seguridad, Backend, Sprint 10
+
+Comentarios: Verificar la compatibilidad con la base de usuarios internacionales para el envío de SMS.
+
+Enlaces: Documento de Especificación de Requerimientos de Seguridad
+
+Historial de Cambios:
+
+    01/10/2023: Creado por [nombre]
+    05/10/2023: Prioridad actualizada a Alta por [nombre]
+
+
+De Product Backlog a Sprint Backlog

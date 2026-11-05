@@ -1,0 +1,37 @@
+PRD
+
+En el módulo anterior has aprendido algunas de las tareas clave a la hora de comenzar una nueva funcionalidad o producto, conjugando visión de producto y visión técnica en artefactos como la descripción de funcionalidades clave, los casos de uso, el modelo de datos o el diseño de alto nivel del sistema.
+
+Estos artefactos podrían ser una versión simplificada del PRD (Product Requirements Document), un documento ampliamente utilizado en la gestión de proyectos tradicional.
+1. Introducción al PRD
+
+Un Documento de Requisitos del Producto (PRD) es una herramienta esencial en el ámbito de la gestión de proyectos y el desarrollo de productos. Este documento detalla las necesidades y expectativas de un producto, proporcionando una guía clara para los equipos de desarrollo sobre lo que deben construir y por qué.
+Función del PRD
+
+El PRD actúa como un puente entre la concepción inicial de un producto y su implementación técnica. Define claramente el propósito del producto, sus características, funcionalidades y los criterios bajo los cuales se considerará exitoso. Este documento es crucial para asegurar que todos los involucrados en el desarrollo del producto estén alineados con los objetivos y expectativas.
+Componentes Clave de un PRD
+
+Los componentes clave de un Documento de Requisitos del Producto (PRD) varían ligeramente según las fuentes, pero generalmente incluyen los siguientes elementos fundamentales:
+
+    Introducción y Objetivos: Proporciona un resumen del producto, incluyendo el propósito, los objetivos y las metas que se espera alcanzar con el producto.
+    Stakeholders: Identifica a todas las partes interesadas, incluyendo usuarios, compradores, fabricantes, asistencia al cliente, marketing y ventas, socios externos, instancias reguladoras, minoristas, entre otros.
+    Historias de Usuarios: Describe cómo los diferentes usuarios interactúan con el producto, lo que ayuda a entender mejor las necesidades del usuario final.
+    Componentes Principales y Sitemaps: Detalla la estructura y organización del producto, incluyendo sus componentes principales y cómo se relacionan entre sí.
+    Características y Funcionalidades: Enumera y describe las características y funcionalidades específicas que el producto debe tener para satisfacer las necesidades identificadas.
+    Diseño y Experiencia del Usuario: Incluye especificaciones sobre el diseño del producto y la experiencia del usuario, asegurando que el producto sea usable y estéticamente agradable.
+    Requisitos Técnicos: Detalla los aspectos técnicos necesarios para el desarrollo del producto, incluyendo hardware, software, interactividad, personalización y normativas.
+    Planificación del Proyecto: Proporciona información sobre plazos, hitos y dependencias, crucial para la planificación y gestión efectiva del proyecto.
+    Criterios de aceptación: Define los estándares y condiciones bajo los cuales el producto será aceptado tras su finalización.
+    Apéndices y Recursos Adicionales: Puede incluir glosarios, explicaciones de términos, recursos externos, y otros documentos de referencia que apoyen el desarrollo del producto.
+
+Estos componentes aseguran que el PRD sirva como una herramienta de comunicación efectiva y un punto de referencia durante todo el proceso de desarrollo del producto, ayudando a alinear a todos los involucrados con la visión del producto y facilitando la toma de decisiones informadas.
+Importancia del PRD
+
+El PRD es fundamental para minimizar riesgos y malentendidos durante el proceso de desarrollo. Asegurar que todos los miembros del equipo, desde diseñadores y desarrolladores hasta stakeholders y clientes, comprendan completamente lo que se debe entregar y cuáles son las prioridades.
+Uso en Metodologías Ágiles
+
+El PRD está tradicionalmente asociado con metodologías de desarrollo en cascada. En entornos ágiles, la documentación es más dinámica y requiere ajustarse a medida que el proyecto evoluciona, incorporando retroalimentación continua y adaptándose a cambios rápidos en los requisitos del producto. 
+
+La aproximación de analizar a fondo, diseñar a fondo, evaluar herramientas a fondo, etc. no es válida en contextos de alta incertidumbre, donde agile brilla. En estos contextos, los diferentes aspectos a diseñar y planificar se hacen con menos detalle, con menos profundidad y pensando a más corto plazo. Por eso no se usa el concepto de PRD per sé. 
+
+    Lo único que necesitas saber es que el PRD aglutina la información necesaria para implementar el producto, sea cual sea el contexto en el que se desarrolle

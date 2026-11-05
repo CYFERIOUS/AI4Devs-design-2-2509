@@ -1,0 +1,22 @@
+1. Tickets de trabajo en el contexto Agile
+
+Durante una reunión de planificación de sprint o iteración, el equipo decide qué historias de usuario afrontará en ese sprint. Se escogen las historias del backlog de producto que formarán parte del backlog del sprint.
+
+Los equipos discuten a fondo los requisitos técnicos y la funcionalidad que requiere cada historia de usuario. Ésta es la oportunidad de refinar técnicamente la historia de usuario por parte del equipo. Una vez acordados los requisitos, se añaden a la historia. En este momento podemos denominarlos tickets de trabajo.
+
+En esta sección explicaremos qué son y cómo la inteligencia artificial puede facilitar su generación y estimación.
+¿Qué son los Tickets de trabajo?
+
+Los tickets de trabajo (o tareas), son una parte integral de la metodología Agile. Son esencialmente unidades de trabajo que describen una característica específica, una tarea técnica, un bug a corregir, o cualquier otro tipo de actividad que necesita ser completada para avanzar en el proyecto. 
+
+Un ticket de trabajo es una descripción detallada de una tarea que debe ser realizada. En Agile, estos suelen estar formateados como user stories, que incluyen detalles sobre el usuario, la necesidad y el resultado deseado.
+
+Los componentes mínimos de un ticket de trabajo son un título breve y descriptivo, detalles en profundidad sobre lo que necesita hacerse, la urgencia de la tarea en una escala de clasificación conocida, y una estimación del tiempo o esfuerzo requerido para completarla. 
+Tipos de Tickets de trabajo
+
+    Características (Features): Descripciones de funcionalidades que el producto debe tener. Vinculados directamente a historias de usuario
+    Tareas Técnicas: Mejoras de infraestructura, refactoring de código, etc.
+    Bugs/Errores: Problemas detectados o conocidos que necesitan resolverse.
+    Mejoras: Sugerencias y mejoras basadas en el feedback del usuario.
+    Investigación (spike): es un elemento del Product Backlog orientado a la investigación o experimentación, cuya finalidad es obtener el aprendizaje necesario para implementar la funcionalidad solicitada por el Product Owner o cliente. En estos casos, se suele dividir la user story en 2, una relativa a la investigación, y otra posterior relativa a la característica a implementar.
+

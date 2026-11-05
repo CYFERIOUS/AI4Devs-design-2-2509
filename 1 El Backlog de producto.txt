@@ -1,0 +1,10 @@
+1. El Backlog de producto en el contexto Agile
+
+Hemos comentado en varias ocasiones en la sección anterior el concepto "Backlog", pero todavía no lo hemos definido apropiadamente. Ahora es el momento de entender este concepto, y cómo se relaciona con las historias de usuario.
+¿Qué es el Backlog del Producto?
+
+El backlog de producto es una lista ordenada de todo lo que se necesita realizar en el producto, incluyendo características, funciones, requisitos técnicos, y correcciones necesarias.
+
+Es decir, es el conjunto de todas las historias de usuario definidas, pero con un factor a tener en cuenta: están ordenadas. Las historias de usuario se priorizan, y esa priorización genera un orden de implementación único. Este orden define qué harán los equipos en las próximas iteraciones.
+
+Sirve como una herramienta de planificación dinámica que guía el desarrollo basado en las prioridades y objetivos del proyecto.

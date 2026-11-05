@@ -1,0 +1,116 @@
+2. Introducción a las Historias de Usuario
+
+Vamos a centrarnos ahora en el componente esencial de los flujos de trabajo en equipos de software ágiles: las historias de usuario. 
+
+Ya se ha comentado que describen una características desde la perspectiva del valor aportado al usuario final. Sin embargo, a menudo se genera confusión entre las historias de usuario, los casos de uso y los tickets de trabajo. Los 3 nos ayudan a identificar ls funcionalidades que vamos a desarrollar, así como los requisitos, tanto funcionales como no funcionales, pero desde diferentes ópticas. ¿Cómo se relacionan, y en qué se diferencian?
+
+    User Stories: Estas historias describen una función del software desde la perspectiva del usuario final. A menudo se redactan en la forma "Como [rol de usuario], quiero [objetivo] para que pueda [beneficio]". Las User Stories pueden derivarse directamente de las funcionalidades o casos de uso identificadas en la fase de análisis, y deben centrarse en satisfacer una necesidad del usuario final.
+    Use Cases: Los Use Cases son descripciones más detalladas de cómo un sistema debe comportarse y se utilizan para capturar las interacciones de usuario y sistema. A menudo proporcionan un paso a paso de cómo un usuario interactúa con una funcionalidad para lograr un resultado y pueden incluir flujos de trabajo alternativos o "caminos felices" y "no tan felices". Los casos de uso pueden ser útiles para describir tanto requisitos funcionales como no funcionales. Más información y ejemplos en el módulo anterior
+    Tickets de trabajo (a veces llamados "issues" o "historias" en JIRA y otras plataformas): Estos son los elementos de trabajo individuales que los desarrolladores deben completar. Estos tickets pueden representar User Stories o Use Cases, o pueden representar tareas técnicas específicas necesarias para implementar una funcionalidad (feature). Una feature puede desglosarse en varios tickets dependiendo de su complejidad.
+
+Así que, para resumir:
+
+    En el análisis de requisitos y casos de uso se define la visión y los objetivos del producto, y se identifican las features necesarias para cumplirlo. 
+    Las features podrían ser un User Story o un conjunto de User Stories que, una vez implementadas, cumplen con un Requisito Funcional. 
+    Cada User Story puede a su vez desglosarse en Tickets de trabajo que son las tareas específicas que los desarrolladores deben llevar a cabo para implementar la feature. En estos tickets de trabajo se deben cubrir requisitos tanto funcionales como no funcionales (tales como tiempos de respuesta, seguridad, escalabilidad, mantenibilidad...).
+
+Características de las User Stories
+
+Las User Stories describen una característica del software desde la perspectiva del usuario final. 
+
+Las características más importantes que deben cumplir las User Stories para cumplir su cometido son:
+
+    Descripción informal y en lenguaje natural: Las User Stories describen las características del software de una manera sencilla y no técnica, desde el punto de vista del usuario. Es importante el storytelling, no es una descripción técnica, y si se puede vincular al avatar / buyer persona / usuario que lo demanda, mejor.
+    Enfocadas en el usuario: Las User Stories se enfocan en lo que el usuario quiere lograr, en lugar de en las funcionalidades técnicas del sistema.
+    Estructura clásica: Generalmente siguen el formato: "Como un [tipo de usuario], quiero [realizar una acción] para [obtener un beneficio]".
+    Priorización y estimación: Las User Stories se priorizan, y se les asigna un esfuerzo estimado por parte del equipo de desarrollo en caso de que sea una de las variables a tener en cuenta en la priorización.
+    Conversación y confirmación: Las User Stories fomentan la conversación entre los responsables de producto, los stakeholders y el equipo técnico, y se confirman una vez que la funcionalidad se ha implementado.
+    Evolución iterativa: A medida que el proyecto avanza, las User Stories pueden evolucionar y cambiar para adaptarse a las necesidades cambiantes.
+
+
+Pero quién escribe las User Stories?
+
+En el contexto de metodologías ágiles como Scrum, cualquiera puede escribir User Stories. Es responsabilidad del Product Owner asegurarse de que exista un Product Backlog actualizado y priorizado de User Stories, pero eso no significa que el Product Owner sea el único que las escribe. Los propietarios de productos, las partes interesadas, los gerentes de productos y otros miembros del equipo de negocios participan en la redacción de User Stories. Se recomienda que la redacción de User Stories sea un esfuerzo colaborativo de todo el equipo ágil, lo que incluye al Product Owner, Business Analyst, desarrolladores, testers y cualquier otro rol relevante en el equipo.
+
+Las User Stories son una herramienta central para debatir y validar las necesidades de los usuarios y trabajar en su implementación. Proporcionan un lenguaje universal que los miembros del equipo, las partes interesadas y los clientes entienden y hablan, lo que facilita la colaboración y el entendimiento mutuo.
+
+En la práctica, esto significa que las User Stories se utilizan para desarrollar una comprensión del producto deseado por el usuario y para guiar el desarrollo del software de manera incremental y centrada en el valor
+Como crear buenas user stories
+
+    Enfocarse en el usuario:
+        Las user stories deben estar escritas desde la perspectiva del usuario final, no desde la perspectiva interna de la organización.
+        Utilizar personajes o "personas" para entender mejor las necesidades y objetivos de los usuarios.
+    Mantener un formato simple y conciso:
+        Seguir el formato estándar: "Como [tipo de usuario], quiero [realizar una acción] para [obtener un beneficio]".
+        Evitar detalles técnicos o instrucciones de implementación.
+        Mantener las historias lo suficientemente pequeñas y entregables en un sprint.
+    Priorizar y estimar:
+        Priorizar las historias de usuario en función de su valor para el negocio y el usuario.
+        Estimar el esfuerzo requerido para implementar cada historia.
+    Fomentar la colaboración:
+        Escribir las historias de usuario de manera colaborativa con el equipo de desarrollo.
+        Usar las historias de usuario como punto de partida para conversaciones más profundas.
+    Incluir criterios de aceptación:
+        Definir claramente los criterios que deben cumplirse para considerar una historia "terminada".
+        Evitar centrarse en cómo se construirá la funcionalidad.
+    Mantener las historias actualizadas:
+        Estar preparado para evolucionar y refinar las historias a medida que el proyecto avanza.
+        Utilizar técnicas como el User Story Mapping para organizar y priorizar las historias.
+
+Siguiendo estos pasos, se pueden crear user stories efectivas que mantengan el enfoque en las necesidades de los usuarios, faciliten la colaboración del equipo y guíen el desarrollo del producto de manera ágil y centrada en el valor.
+
+Estructura basica de una User Story
+
+    Formato estándar: "Como [tipo de usuario], quiero [realizar una acción] para [obtener un beneficio]".
+    Descripción: Una descripción concisa y en lenguaje natural de la funcionalidad que el usuario desea.
+    Criterios de Aceptación: Condiciones específicas que deben cumplirse para considerar la User Story como "terminada", éstos deberian de seguir un formato similar a “Dado que” [contexto inicial], "cuando” [acción realizada], “entonces” [resultado esperado].
+    Notas adicionales:  Notas que puedan ayudar al desarrollo de la historia
+    Tareas: Lista de tareas y subtareas para que esta historia pueda ser completada
+
+
+Ejemplos de User Story
+
+    Desarrollo de Productos:"Como gerente de producto, quiero una manera en que los miembros del equipo puedan entender cómo las tareas individuales contribuyen a los objetivos, para que puedan priorizar mejor su trabajo."
+    Experiencia del Cliente:"Como cliente recurrente, espero que mi información quede guardada para crear una experiencia de pago más fluida, para que pueda completar mis compras de manera rápida y sencilla."
+    Aplicación Móvil:"Como usuario frecuente de la aplicación, quiero una forma de simplificar la información relevante de la manera más rápida posible, para poder acceder a la información que necesito de manera eficiente."
+
+Estos ejemplos muestran cómo las User Stories se enfocan en las necesidades y objetivos de los usuarios finales, en lugar de en las funcionalidades técnicas. La estructura simple y el lenguaje natural ayudan a que todos los miembros del equipo, incluyendo stakeholders no técnicos, puedan entender y colaborar en el desarrollo del producto.
+
+Ejemplo completo:
+
+Tal y como se mostró en el primer tema, una estructura clásica de User Story podría ser:
+
+Título de la Historia de Usuario: 
+
+    Como [rol del usuario],
+    quiero [acción que desea realizar el usuario],
+    para que [beneficio que espera obtener el usuario].
+
+Criterios de Aceptación:
+
+    [Detalle específico de funcionalidad]
+    [Detalle específico de funcionalidad]
+    [Detalle específico de funcionalidad]
+
+Notas Adicionales:
+
+    [Cualquier consideración adicional]
+
+Historias de Usuario Relacionadas:
+
+    [Relaciones con otras historias de usuario]
+
+ 
+
+
+Como la AI puede ayudarnos a crear nuestras User Stories
+
+La inteligencia artificial puede ser de gran ayuda en el proceso de identificación, creación, evaluación, revisión y priorización de User Stories de las siguientes formas:
+
+    Identificación: La IA puede analizar el PRD y otras fuentes de datos para identificar automáticamente las necesidades y requerimientos de los usuarios que luego se pueden convertir en User Stories.
+    Creación: Utilizando técnicas de generación de lenguaje natural, la IA puede ayudar a redactar nuevas User Stories basadas en las necesidades del usuario y los requisitos del producto.
+    Evaluación: La IA puede utilizar algoritmos de aprendizaje automático para evaluar y validar las User Stories, identificando posibles inconsistencias, lagunas o conflictos en los requisitos.
+    Revisión: La IA puede ayudar en la revisión de las User Stories, proporcionando recomendaciones para mejorar la claridad, coherencia y completitud de las historias.
+    Priorización: Basándose en ciertos criterios predefinidos, la IA puede ayudar a priorizar las User Stories en función de su valor para el usuario, complejidad, dependencias y otros factores relevantes.
+
+Al aprovechar la inteligencia artificial en el proceso de creación y gestión de User Stories, los equipos de desarrollo pueden optimizar su tiempo y recursos, garantizando que las historias estén bien definidas, alineadas con las necesidades del usuario y priorizadas de manera efectiva para el éxito del producto.

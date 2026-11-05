@@ -1,0 +1,118 @@
+2. Uso de la Inteligencia Artificial para preparar el Sprint
+
+En esta última sección, veremos cómo la inteligencia artificial (IA) puede ser una gran aliada a la hora de optimizar la planificación y ejecución del sprint. Aquí se exploran varias maneras en las que los asistentes pueden mejorar la eficiencia y precisión a la hora de preparar el siguiente sprint:
+1. Generación y enriquecimiento automático de Tickets
+
+    Documentación de requisitos: Se utilizan técnicas NLP para analizar documentos de especificaciones, discusiones grabadas o feedback de usuarios. De este contexto puede identificar automáticamente requerimientos y convertirlos en tickets de trabajo detallados, agilizando la conversión de información difusa, o desagregada, en tareas concretas.
+    Documentación de criterios de aceptación: También pueden generar automáticamente criterios de aceptación claros y medibles para los tickets, asegurando que todos los requisitos críticos estén adecuadamente documentados.
+    Clasificación y Categorización: Se pueden clasificar los nuevos tickets automáticamente en las categorías adecuadas (como bugs, nuevas características, mejoras) y etiquetarlos automáticamente según el contenido (por ejemplo, UI, backend, seguridad), solo teniendo en cuenta el contenido del ticket.
+
+2. Estimación de Tickets
+
+    Prioridad: Con algo de contexto, como la prioridad dada anteriormente a otros tickets en función del potencial, urgencia y carga de trabajo, los asistentes pueden aprender a establecer una prioridad inicial a los tickets del backlog.
+    Esfuerzo: Lo mismo sucede a la hora de estimar el esfuerzo necesario para completar cada ticket. Basándose en análisis de tickets similares completados previamente, y considerando variables como la complejidad del ticket, habilidades del equipo y otros factores contextuales, puede ayudar a .
+    Aprendizaje continuo: La AI puede aprender de las desviaciones entre las estimaciones y el tiempo real empleado, ajustando sus predicciones para mejorar la precisión con el tiempo. Además, puede realizar simulaciones complejas a partir de datos no estructurados, dándonos nuevos super-poderes de estimación (ver ejemplo a continuación).
+
+3. Priorización automática
+
+    Optimización de Recursos: Utilizando modelos predictivos, la AI puede ayudar a priorizar tickets basándose en factores como impacto en el cliente, recursos disponibles y deadlines.
+    Balance de Carga de Trabajo: Algoritmos inteligentes pueden sugerir reasignaciones de tareas para equilibrar la carga de trabajo entre los equipos.
+
+4. Balance de carga de trabajo
+
+    Distribución Equitativa: Algoritmos pueden asignar tareas a cada desarrollador basándose en su habilidad y experiencia previa, asegurando que todos los miembros del equipo tengan una carga equitativa y adecuada a sus capacidades.
+    Ajustes Dinámicos: Si ocurren cambios durante el sprint, como una tarea que resulta más compleja de lo esperado, la IA puede sugerir reasignaciones en tiempo real para mantener el equilibrio y asegurar que el sprint pueda completarse a tiempo.
+
+5. Integración y automatización de feedback
+
+    Análisis de retrospectivas y feedback: Analizar automáticamente el feedback de los sprints anteriores para identificar áreas de mejora en procesos, herramientas o colaboración dentro del equipo.
+    Recomendaciones proactivas: Sugerir entrenamientos, recursos o cambios en las prácticas de trabajo basándose en patrones identificados a través del análisis de múltiples sprints (comentarios en pull requests, retrospectivas, tiempo trackeado vs tiempo estimado...)
+
+Ejemplo de uso: predicción del esfuerzo para completar el backlog usando la técnica Montecarlo
+
+El método de Monte Carlo es una técnica estadística que usa muestras aleatorias para resolver problemas que podrían ser deterministas en principio. Es particularmente útil en la planificación de proyectos para estimar el tiempo hasta la finalización cuando hay incertidumbre o variabilidad en los datos, como en el desarrollo de software. 
+
+Prompt:
+
+    Eres un experto planificador de proyectos.
+
+    La situación es: el equipo ha estado realizando Sprints durante un tiempo con iteraciones de dos semanas de duración (10 días laborables). Hay un Product Backlog estimado de 510 puntos restantes. Conocemos las velocidades del equipo para los Sprints 4, 6, 7, 8, 10, 11 y 12. Estas fueron de 114, 143, 116, 109, 127, 153 y 120 puntos respectivamente. No tenemos los datos para otros Sprints y algunos Sprints evidentemente faltan. Asumimos que no habrá cambios en los puntos del backlog y que el equipo trabajará solo en esas tareas en las siguientes semanas.
+
+    Utiliza el método de Monte Carlo para estimar el tiempo que tardaría el equipo en completar el product backlog, explicando paso a paso.
+
+Respuesta 🤖
+
+Paso 1: Recopilar Datos
+
+Has proporcionado las velocidades de los Sprints 4, 6, 7, 8, 10, 11 y 12, que son 114, 143, 116, 109, 127, 153 y 120 puntos respectivamente. Estas velocidades son una medida de cuántos puntos de trabajo puede completar tu equipo en un sprint.
+
+Paso 2: Simular Sprints Futuros
+
+Usando las velocidades dadas, podemos simular sprints futuros seleccionando aleatoriamente de estas velocidades para estimar cuántos sprints se necesitarían para completar el backlog restante de 510 puntos.
+
+Paso 3: Ejecutar las Simulaciones
+
+Para cada simulación:
+
+    Comienza con el total de puntos del backlog (510).
+    Elige aleatoriamente una velocidad de las proporcionadas para representar la finalización del próximo sprint.
+    Resta la velocidad elegida del backlog.
+    Repite hasta que el backlog sea cero o menos.
+    Registra el número de sprints que tomó completar el backlog.
+
+Paso 4: Analizar los Resultados
+
+Después de realizar muchas simulaciones (por ejemplo, 10,000), analizamos los resultados. Podemos calcular:
+
+    El número promedio de sprints necesarios para completar el backlog.
+    El rango (mínimo y máximo) de sprints que se tomaron en todas las simulaciones.
+    Intervalos de confianza (por ejemplo, hay un 95% de posibilidades de que el proyecto se complete en X a Y sprints).
+import numpy as np
+ 
+  # Sprint velocities provided
+  velocities = np.array([114, 143, 116, 109, 127, 153, 120])
+  
+  # Product backlog points remaining
+  backlog_points = 510
+  
+  # Number of simulations
+  num_simulations = 10000
+  
+  # Array to hold the number of sprints needed for each simulation
+  sprints_needed = []
+  
+  for _ in range(num_simulations):
+      remaining_backlog = backlog_points
+      sprints_count = 0
+      while remaining_backlog > 0:
+          # Randomly choose a velocity from the provided velocities
+          chosen_velocity = np.random.choice(velocities)
+          # Subtract the chosen velocity from the remaining backlog
+          remaining_backlog -= chosen_velocity
+          # Increment the sprint count
+          sprints_count += 1
+      sprints_needed.append(sprints_count)
+  
+  # Calculate the average, min, and max number of sprints needed
+  average_sprints = np.mean(sprints_needed)
+  min_sprints = np.min(sprints_needed)
+  max_sprints
+  
+  Paso 5: Estimar el Tiempo
+
+Con el número promedio de sprints necesarios para completar el backlog, puedes estimar el tiempo multiplicando este número por la duración de un sprint (2 semanas en tu caso).
+
+Después de ejecutar 10,000 simulaciones, los resultados son:
+
+    Número Promedio de Sprints Necesarios: Aproximadamente 4.6 sprints.
+    Número Mínimo de Sprints Observados: 4 sprints.
+    Número Máximo de Sprints Observados: 5 sprints.
+    Intervalo de Confianza del 95%: Hay un 95% de posibilidades de que el proyecto se complete en 4 a 5 sprints.
+
+
+Ejemplo de uso: estimación de esfuerzo
+
+Para finalizar, veremos un ejemplo de prompt sencillo que ayuda a estimar el esfuerzo de los diversos tickets del backlog, usando la tabla de prioridades definida en la sección anterior:
+
+    Considera la tabla donde se detallan las historias de usuario del backlog y sus prioridades en función de varios factores.
+    Genera una tabla con todos los tickets de trabajo necesarios para completar el backlog, y añade tu sugerencia de estimación de puntos
